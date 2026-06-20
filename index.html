@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>&lt;/&gt; Code Image Gallery</h1>
+    <p class="subtitle">Display and filter HTML, CSS &amp; JS images</p>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterImages('all')">All</button>
+      <button class="filter-btn" onclick="filterImages('html')">HTML</button>
+      <button class="filter-btn" onclick="filterImages('css')">CSS</button>
+      <button class="filter-btn" onclick="filterImages('js')">JavaScript</button>
+    </div>
+
+    <div class="gallery">
+
+      <!-- HTML -->
+      <img src="images/HTML1.jpg" class="gallery-img" data-category="html" alt="HTML 1">
+      <img src="images/HTML2.jpg" class="gallery-img" data-category="html" alt="HTML 2">
+      <img src="images/HTML3.jpg" class="gallery-img" data-category="html" alt="HTML 3">
+
+      <!-- CSS -->
+      <img src="images/CSS1.jpg" class="gallery-img" data-category="css" alt="CSS 1">
+      <img src="images/CSS2.jpg" class="gallery-img" data-category="css" alt="CSS 2">
+      <img src="images/CSS3.jpg" class="gallery-img" data-category="css" alt="CSS 3">
+
+      <!-- JS -->
+      <img src="images/JavaScript1.jpg" class="gallery-img" data-category="js" alt="JS 1">
+      <img src="images/JavaScript2.jpg" class="gallery-img" data-category="js" alt="JS 2">
+      <img src="images/JavaScript3.jpg" class="gallery-img" data-category="js" alt="JS 3">
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
